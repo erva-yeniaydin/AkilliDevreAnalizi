@@ -1,0 +1,6 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 12
+names: ['LCD', 'ardunio', 'battery', 'bottom', 'breadboard', 'capacitor', 'contactor', 'led', 'potansiyometre', 'resistor', 'wires', 'transistor']
